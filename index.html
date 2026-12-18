@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">TaskFlow</div>
+        <p>Manage your tasks. Achieve your goals.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Task Form -->
+        <section class="add-task-section">
+            <h2>Add New Task</h2>
+
+            <form class="task-form">
+                <input
+                    type="text"
+                    placeholder="Enter your task"
+                    aria-label="Task title"
+                >
+
+                <select aria-label="Select priority">
+                    <option value="">Select Priority</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <button type="button">+ Add Task</button>
+            </form>
+        </section>
+
+        <!-- Kanban Board -->
+        <section class="board">
+
+            <!-- To Do Column -->
+            <div class="column">
+                <h2>To Do <span>(2)</span></h2>
+
+                <div class="task-card">
+                    <h3>Design Homepage</h3>
+                    <span class="priority-high">High</span>
+                    <p>Due: 20 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Create Login Page</h3>
+                    <span class="priority-medium">Medium</span>
+                    <p>Due: 22 Dec 2026</p>
+                </div>
+            </div>
+
+            <!-- In Progress Column -->
+            <div class="column">
+                <h2>In Progress <span>(2)</span></h2>
+
+                <div class="task-card">
+                    <h3>Develop Dashboard</h3>
+                    <span class="priority-high">High</span>
+                    <p>Due: 24 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Write CSS Styles</h3>
+                    <span class="priority-low">Low</span>
+                    <p>Due: 25 Dec 2026</p>
+                </div>
+            </div>
+
+            <!-- Done Column -->
+            <div class="column">
+                <h2>Done <span>(2)</span></h2>
+
+                <div class="task-card">
+                    <h3>Create Project Folder</h3>
+                    <span class="priority-low">Low</span>
+                    <p>Due: 15 Dec 2026</p>
+                </div>
+
+                <div class="task-card">
+                    <h3>Setup VS Code</h3>
+                    <span class="priority-medium">Medium</span>
+                    <p>Due: 16 Dec 2026</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

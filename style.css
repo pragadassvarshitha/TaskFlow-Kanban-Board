@@ -1,0 +1,180 @@
+
+/* CSS Variables */
+:root {
+    --primary: #5b5bd6;
+    --background: #f4f5fa;
+    --white: #ffffff;
+
+    --high-bg: #ffe1e1;
+    --high-text: #d63031;
+
+    --medium-bg: #fff0cc;
+    --medium-text: #c58a00;
+
+    --low-bg: #d9f5e5;
+    --low-text: #16834b;
+}
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: #292943;
+}
+
+/* Header */
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 25px 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #eeeeff;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Add Task Section */
+.add-task-section {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.add-task-section h2 {
+    margin-bottom: 18px;
+}
+
+.task-form {
+    display: flex;
+    gap: 12px;
+}
+
+.task-form input,
+.task-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 0;
+    font-size: 14px;
+}
+
+.task-form button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Kanban Board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Columns */
+.column {
+    background: #e9eaf3;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 350px;
+}
+
+.column h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.column h2 span {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Task Cards */
+.task-card {
+    background: var(--white);
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.task-title {
+    font-size: 16px;
+}
+
+.task-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.task-card p {
+    font-size: 13px;
+    color: #777;
+    margin-top: 12px;
+}
+
+/* Priority Labels */
+.priority-high,
+.priority-medium,
+.priority-low {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority-high {
+    background: var(--high-bg);
+    color: var(--high-text);
+}
+
+.priority-medium {
+    background: var(--medium-bg);
+    color: var(--medium-text);
+}
+
+.priority-low {
+    background: var(--low-bg);
+    color: var(--low-text);
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .board {
+        grid-template-columns: 1fr;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .header {
+        padding: 20px;
+    }
+}
