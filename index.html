@@ -8,32 +8,30 @@
 
     <title>TaskFlow - Kanban Board</title>
 
-    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
+    <header class="header">
         <h1>TaskFlow</h1>
-        <p>Collaborative Sprint & Kanban Workspace</p>
+        <p>Collaborative Sprint &amp; Kanban Workspace</p>
     </header>
 
-    <!-- Main Content -->
-    <main>
+    <main class="container">
 
         <!-- Add Task Section -->
         <section class="add-task-section">
 
             <h2>Add New Task</h2>
 
-            <form id="taskForm" class="task-form">
+            <form id="taskForm">
 
                 <input
                     type="text"
                     id="taskTitle"
-                    placeholder="Enter your task title"
+                    placeholder="Enter task title"
                     required
                 >
 
@@ -44,10 +42,33 @@
                 </select>
 
                 <button type="submit" id="addTaskBtn">
-                    + Add Task
+                    Add Task
                 </button>
 
             </form>
+
+        </section>
+
+        <!-- Week 3 Search and Import Section -->
+        <section class="week3-controls">
+
+            <h2>Manage Your Tasks</h2>
+
+            <div class="search-import">
+
+                <input
+                    type="text"
+                    id="taskSearch"
+                    placeholder="Search tasks by title..."
+                >
+
+                <button type="button" id="importTasksBtn">
+                    Import Sample Tasks
+                </button>
+
+            </div>
+
+            <p id="importStatus" role="status" aria-live="polite"></p>
 
         </section>
 
@@ -59,7 +80,7 @@
             <div class="board" id="board">
 
                 <!-- To Do Column -->
-                <div class="column todo-column" id="todo">
+                <div class="column" id="todo">
 
                     <div class="column-header">
                         <h3>To Do</h3>
@@ -71,7 +92,7 @@
                 </div>
 
                 <!-- In Progress Column -->
-                <div class="column doing-column" id="doing">
+                <div class="column" id="doing">
 
                     <div class="column-header">
                         <h3>In Progress</h3>
@@ -83,7 +104,7 @@
                 </div>
 
                 <!-- Done Column -->
-                <div class="column done-column" id="done">
+                <div class="column" id="done">
 
                     <div class="column-header">
                         <h3>Done</h3>
@@ -101,14 +122,11 @@
     </main>
 
     <!-- Footer -->
-    <footer>
-        <p>
-            &copy; 2026 TaskFlow |
-            Built with HTML, CSS and JavaScript
-        </p>
+    <footer class="footer">
+        <p>TaskFlow | Week 3 Web Development Internship</p>
     </footer>
 
-    <!-- JavaScript File -->
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>

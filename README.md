@@ -1,57 +1,68 @@
 
-# TaskFlow - Collaborative Sprint & Kanban Workspace
-
-## About
-TaskFlow is a simple Kanban task management board created using HTML and CSS.
-
-## Features
-- Three columns: To Do, In Progress and Done
-- Sample task cards
-- High, Medium and Low priority labels
-- Due dates
-- Responsive design
-
-## Technologies Used
-- HTML5
-- CSS3
-- CSS Grid
-- Git
-- GitHub
-
-## Project Status
-Week 1 - Static Kanban Board Completed.
-
 # TaskFlow - Kanban Board
 
-## About the Project
-TaskFlow is a Kanban task management board
-built using HTML, CSS and JavaScript.
+## Project Overview
 
-## Features
-- Three columns: To Do, In Progress and Done.
-- Add new tasks.
+TaskFlow is a simple Kanban task management application developed using HTML, CSS and JavaScript.
+
+It helps users organize tasks into three columns:
+- To Do
+- In Progress
+- Done
+
+## Week 3 Features
+
+- Add new tasks with priority levels.
 - Move tasks between columns.
-- Delete tasks with confirmation.
-- Automatic task count updates.
-- Task priority selection.
-- Empty task validation.
+- Delete unwanted tasks.
+- Save tasks using browser localStorage.
+- Load saved tasks after refreshing the page.
+- Import five sample tasks using JSONPlaceholder API.
+- Display loading messages during API requests.
+- Handle API errors using try/catch.
+- Search tasks by title in real time.
+- Automatically update task counts.
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 - JavaScript
+- Browser localStorage
+- Fetch API
+- JSONPlaceholder API
 
-## Week 2 Learning
-- JavaScript arrays and objects.
-- DOM manipulation.
-- Event listeners.
-- Event delegation.
-- Dynamic task rendering.
+## API Used
+
+https://jsonplaceholder.typicode.com/todos?_limit=5
 
 ## How to Run
-1. Clone this repository.
+
+1. Download or clone this repository.
 2. Open the project folder.
-3. Open index.html in your browser.
+3. Open index.html in a web browser.
+4. Start adding, searching and managing tasks.
+5. Click Import Sample Tasks to import sample data.
+
+## Project Structure
+
+TaskFlow-Kanban-Board/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+## Week 3 Learning Outcomes
+
+- Learned localStorage.
+- Practiced JSON.stringify and JSON.parse.
+- Integrated a public API using fetch.
+- Used async/await and try/catch.
+- Implemented live task searching.
 
 ## Internship
-SkillMe Remote Web Development Internship.
+
+Remote Web Development Internship - SkillMe
+
+Week 3 Task: Saving Tasks & Importing Starter Data
