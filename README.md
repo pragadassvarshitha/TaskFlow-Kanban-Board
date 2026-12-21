@@ -56,7 +56,7 @@ Tested at 375px mobile screen width.
 
 ## Live Demo
 
-Coming soon - GitHub Pages deployment.
+[Click here to view TaskFlow](https://pragadassvarshitha.github.io/TaskFlow-Kanban-Board/)
 
 ## Author
 
