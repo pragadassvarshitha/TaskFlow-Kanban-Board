@@ -207,3 +207,111 @@ body {
 .task-list {
     min-height: 100px;
 }
+
+/* =================================
+   WEEK 4 - RESPONSIVE DESIGN
+================================= */
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    .board {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .column {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .add-task-section,
+    .week3-controls {
+        width: 100%;
+    }
+
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 20px 15px;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .add-task-section {
+        padding: 15px;
+    }
+
+    #taskForm {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #taskTitle,
+    #taskPriority,
+    #addTaskBtn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .search-import {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #taskSearch,
+    #importTasksBtn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .board {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .column {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .task-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .task-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    button {
+        min-height: 40px;
+    }
+
+}

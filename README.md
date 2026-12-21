@@ -1,68 +1,67 @@
 
 # TaskFlow - Kanban Board
 
-## Project Overview
+A responsive task management application built using HTML, CSS and JavaScript.
 
-TaskFlow is a simple Kanban task management application developed using HTML, CSS and JavaScript.
+## Features
 
-It helps users organize tasks into three columns:
-- To Do
-- In Progress
-- Done
-
-## Week 3 Features
-
-- Add new tasks with priority levels.
-- Move tasks between columns.
-- Delete unwanted tasks.
-- Save tasks using browser localStorage.
-- Load saved tasks after refreshing the page.
-- Import five sample tasks using JSONPlaceholder API.
-- Display loading messages during API requests.
-- Handle API errors using try/catch.
-- Search tasks by title in real time.
-- Automatically update task counts.
+- Add new tasks
+- Delete tasks
+- Move tasks between columns
+- Drag and drop functionality
+- Task priority management
+- Search tasks by title
+- Save tasks using LocalStorage
+- Import sample tasks using API
+- Responsive mobile-friendly design
+- Keyboard accessibility
+- Highlight columns while dragging tasks
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Browser localStorage
-- Fetch API
+- HTML Drag and Drop API
+- LocalStorage
 - JSONPlaceholder API
 
-## API Used
+## Task Board Columns
 
-https://jsonplaceholder.typicode.com/todos?_limit=5
+1. To Do
+2. In Progress
+3. Done
 
-## How to Run
+## How to Run Locally
 
 1. Download or clone this repository.
-2. Open the project folder.
-3. Open index.html in a web browser.
-4. Start adding, searching and managing tasks.
-5. Click Import Sample Tasks to import sample data.
+2. Open the project folder in VS Code.
+3. Open index.html in your browser.
+4. Start managing your tasks.
 
 ## Project Structure
 
-TaskFlow-Kanban-Board/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+TaskFlow/
+|
+|-- index.html
+|-- style.css
+|-- script.js
+|-- README.md
 
-## Week 3 Learning Outcomes
+## Responsive Design
 
-- Learned localStorage.
-- Practiced JSON.stringify and JSON.parse.
-- Integrated a public API using fetch.
-- Used async/await and try/catch.
-- Implemented live task searching.
+The application supports desktop, tablet and mobile screens.
 
-## Internship
+Tested at 375px mobile screen width.
 
-Remote Web Development Internship - SkillMe
+## Live Demo
 
-Week 3 Task: Saving Tasks & Importing Starter Data
+Coming soon - GitHub Pages deployment.
+
+## Author
+
+S S Varshitha
+
+## Internship Project
+
+Week 4 - Web Development Internship
